@@ -1,0 +1,76 @@
+{
+  "entities": [
+    {
+      "key": {
+        "path": [
+          {
+            "kind": "Task",
+            "name": "A"
+          }
+        ]
+      },
+      "properties": {
+        "priority": {
+          "integerValue": "2"
+        }
+      }
+    },
+    {
+      "key": {
+        "path": [
+          {
+            "kind": "Task",
+            "name": "B"
+          }
+        ]
+      },
+      "properties": {
+        "priority": {
+          "integerValue": "3"
+        }
+      }
+    },
+    {
+      "key": {
+        "path": [
+          {
+            "kind": "Task",
+            "name": "C"
+          }
+        ]
+      },
+      "properties": {
+        "priority": {
+          "integerValue": "1"
+        }
+      }
+    }
+  ],
+  "query": {
+    "kind": [
+      {
+        "name": "Task"
+      }
+    ],
+    "filter": {
+      "propertyFilter": {
+        "property": {
+          "name": "priority"
+        },
+        "op": "GREATER_THAN",
+        "value": {
+          "integerValue": "1"
+        }
+      }
+    },
+    "order": [
+      {
+        "property": {
+          "name": "priority"
+        },
+        "direction": "DESCENDING"
+      }
+    ],
+    "limit": 1
+  }
+}
